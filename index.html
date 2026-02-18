@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clínica Saúde & Bem-Estar - Cuidando de você com excelência e dedicação. Agende sua consulta online.">
+    <meta name="keywords" content="clínica médica, saúde, bem-estar, agendamento online, consultas médicas">
+    <title>Clínica Saúde & Bem-Estar | Cuidando de Você</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>Saúde & Bem-Estar</span>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#colaboradores" class="nav-link">Colaboradores</a></li>
+                    <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="btn btn-outline" id="btnAreaPaciente">
+                        <i class="fas fa-user"></i> Área do Paciente
+                    </button>
+                    <button class="btn btn-primary" id="btnAgendar">
+                        <i class="fas fa-calendar-check"></i> Agendar Consulta
+                    </button>
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Cuidando da sua <span class="highlight">saúde</span> com excelência e dedicação
+                </h1>
+                <p class="hero-subtitle">
+                    Atendimento humanizado, tecnologia de ponta e profissionais qualificados para cuidar do seu bem-estar.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg" id="btnAgendarHero">
+                        <i class="fas fa-calendar-check"></i> Agendar Consulta
+                    </button>
+                    <a href="#sobre" class="btn btn-outline btn-lg">
+                        <i class="fas fa-info-circle"></i> Saiba Mais
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-user-md"></i>
+                        <div>
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Especialistas</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-hospital"></i>
+                        <div>
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Anos de Experiência</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <span class="stat-number">10.000+</span>
+                            <span class="stat-label">Pacientes Atendidos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80" alt="Equipe médica profissional" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre a Clínica</h2>
+                <p class="section-subtitle">Conheça nossa história e nossos valores</p>
+            </div>
+            
+            <div class="sobre-content">
+                <div class="sobre-image">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80" alt="Instalações da clínica" loading="lazy">
+                    <div class="sobre-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Certificada ISO 9001</span>
+                    </div>
+                </div>
+                
+                <div class="sobre-text">
+                    <h3>Excelência em cuidados de saúde há mais de 15 anos</h3>
+                    <p>
+                        A <strong>Clínica Saúde & Bem-Estar</strong> nasceu com o propósito de oferecer atendimento médico de excelência, aliando tecnologia de ponta ao cuidado humanizado. Nossa missão é proporcionar saúde e qualidade de vida para nossos pacientes.
+                    </p>
+                    <p>
+                        Com uma equipe multidisciplinar altamente qualificada e instalações modernas, nos destacamos por oferecer um atendimento personalizado e acolhedor, sempre focado nas necessidades individuais de cada paciente.
+                    </p>
+                    
+                    <div class="valores">
+                        <div class="valor-item">
+                            <div class="valor-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <div class="valor-content">
+                                <h4>Missão</h4>
+                                <p>Promover saúde e bem-estar através de atendimento humanizado e tecnologia de ponta.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="valor-item">
+                            <div class="valor-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div class="valor-content">
+                                <h4>Visão</h4>
+                                <p>Ser referência em excelência médica e atendimento humanizado na região.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="valor-item">
+                            <div class="valor-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="valor-content">
+                                <h4>Valores</h4>
+                                <p>Ética, respeito, comprometimento, inovação e cuidado integral com o paciente.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="diferenciais">
+                        <h4>Nossos Diferenciais</h4>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Atendimento humanizado e personalizado</li>
+                            <li><i class="fas fa-check-circle"></i> Equipamentos de última geração</li>
+                            <li><i class="fas fa-check-circle"></i> Agendamento online prático e rápido</li>
+                            <li><i class="fas fa-check-circle"></i> Equipe multidisciplinar qualificada</li>
+                            <li><i class="fas fa-check-circle"></i> Ambiente confortável e acolhedor</li>
+                            <li><i class="fas fa-check-circle"></i> Convênios com os principais planos de saúde</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Serviços</h2>
+                <p class="section-subtitle">Especialidades médicas para cuidar de você e sua família</p>
+            </div>
+            
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>Clínica Geral</h3>
+                    <p>Atendimento médico completo para toda a família, com foco em prevenção e diagnóstico precoce.</p>
+                    <ul class="servico-detalhes">
+                        <li>Check-ups periódicos</li>
+                        <li>Diagnóstico e tratamento</li>
+                        <li>Acompanhamento contínuo</li>
+                    </ul>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Cardiologia</h3>
+                    <p>Cuidados especializados para saúde do coração com tecnologia de ponta em diagnóstico.</p>
+                    <ul class="servico-detalhes">
+                        <li>Ecocardiograma</li>
+                        <li>Teste ergométrico</li>
+                        <li>Holter 24h</li>
+                    </ul>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-x-ray"></i>
+                    </div>
+                    <h3>Ortopedia</h3>
+                    <p>Tratamento de lesões e doenças do sistema musculoesquelético com técnicas modernas.</p>
+                    <ul class="servico-detalhes">
+                        <li>Tratamento de fraturas</li>
+                        <li>Medicina esportiva</li>
+                        <li>Cirurgias ortopédicas</li>
+                    </ul>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Pediatria</h3>
+                    <p>Acompanhamento do crescimento e desenvolvimento saudável das crianças e adolescentes.</p>
+                    <ul class="servico-detalhes">
+                        <li>Puericultura</li>
+                        <li>Vacinação</li>
+                        <li>Atendimento emergencial</li>
+                    </ul>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-female"></i>
+                    </div>
+                    <h3>Ginecologia</h3>
+                    <p>Cuidados especializados para saúde da mulher em todas as fases da vida.</p>
+                    <ul class="servico-detalhes">
+                        <li>Exames preventivos</li>
+                        <li>Pré-natal</li>
+                        <li>Planejamento familiar</li>
+                    </ul>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3>Laboratório</h3>
+                    <p>Exames laboratoriais completos com resultados rápidos e precisos.</p>
+                    <ul class="servico-detalhes">
+                        <li>Análises clínicas</li>
+                        <li>Exames de sangue</li>
+                        <li>Resultados online</li>
+                    </ul>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-lungs"></i>
+                    </div>
+                    <h3>Pneumologia</h3>
+                    <p>Diagnóstico e tratamento de doenças respiratórias com equipamentos modernos.</p>
+                    <ul class="servico-detalhes">
+                        <li>Espirometria</li>
+                        <li>Tratamento de asma</li>
+                        <li>Doenças pulmonares</li>
+                    </ul>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Neurologia</h3>
+                    <p>Tratamento especializado para doenças do sistema nervoso central e periférico.</p>
+                    <ul class="servico-detalhes">
+                        <li>Eletroencefalograma</li>
+                        <li>Tratamento de enxaqueca</li>
+                        <li>Distúrbios neurológicos</li>
+                    </ul>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Endocrinologia</h3>
+                    <p>Tratamento de distúrbios hormonais e metabólicos com acompanhamento contínuo.</p>
+                    <ul class="servico-detalhes">
+                        <li>Diabetes</li>
+                        <li>Tireoide</li>
+                        <li>Obesidade</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colaboradores Section -->
+    <section class="colaboradores" id="colaboradores">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossa Equipe</h2>
+                <p class="section-subtitle">Profissionais qualificados e dedicados ao seu bem-estar</p>
+            </div>
+            
+            <div class="colaboradores-grid">
+                <div class="colaborador-card">
+                    <div class="colaborador-image">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80" alt="Dra. Ana Silva" loading="lazy">
+                        <div class="colaborador-overlay">
+                            <div class="colaborador-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="colaborador-info">
+                        <h3>Dra. Ana Silva</h3>
+                        <p class="colaborador-especialidade">Cardiologista</p>
+                        <p class="colaborador-crm">CRM 12345-SP</p>
+                        <p class="colaborador-descricao">Especialista em cardiologia com mais de 15 anos de experiência.</p>
+                    </div>
+                </div>
+                
+                <div class="colaborador-card">
+                    <div class="colaborador-image">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="Dr. Carlos Mendes" loading="lazy">
+                        <div class="colaborador-overlay">
+                            <div class="colaborador-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="colaborador-info">
+                        <h3>Dr. Carlos Mendes</h3>
+                        <p class="colaborador-especialidade">Ortopedista</p>
+                        <p class="colaborador-crm">CRM 23456-SP</p>
+                        <p class="colaborador-descricao">Especialista em cirurgias ortopédicas e medicina esportiva.</p>
+                    </div>
+                </div>
+                
+                <div class="colaborador-card">
+                    <div class="colaborador-image">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80" alt="Dra. Maria Santos" loading="lazy">
+                        <div class="colaborador-overlay">
+                            <div class="colaborador-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="colaborador-info">
+                        <h3>Dra. Maria Santos</h3>
+                        <p class="colaborador-especialidade">Pediatra</p>
+                        <p class="colaborador-crm">CRM 34567-SP</p>
+                        <p class="colaborador-descricao">Dedicada ao cuidado infantil com atendimento humanizado.</p>
+                    </div>
+                </div>
+                
+                <div class="colaborador-card">
+                    <div class="colaborador-image">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80" alt="Dr. Roberto Lima" loading="lazy">
+                        <div class="colaborador-overlay">
+                            <div class="colaborador-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="colaborador-info">
+                        <h3>Dr. Roberto Lima</h3>
+                        <p class="colaborador-especialidade">Neurologista</p>
+                        <p class="colaborador-crm">CRM 45678-SP</p>
+                        <p class="colaborador-descricao">Especialista em distúrbios neurológicos e cefaleia.</p>
+                    </div>
+                </div>
+                
+                <div class="colaborador-card">
+                    <div class="colaborador-image">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Dra. Juliana Costa" loading="lazy">
+                        <div class="colaborador-overlay">
+                            <div class="colaborador-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="colaborador-info">
+                        <h3>Dra. Juliana Costa</h3>
+                        <p class="colaborador-especialidade">Ginecologista</p>
+                        <p class="colaborador-crm">CRM 56789-SP</p>
+                        <p class="colaborador-descricao">Especialista em saúde da mulher e medicina preventiva.</p>
+                    </div>
+                </div>
+                
+                <div class="colaborador-card">
+                    <div class="colaborador-image">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&q=80" alt="Dr. Fernando Oliveira" loading="lazy">
+                        <div class="colaborador-overlay">
+                            <div class="colaborador-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="colaborador-info">
+                        <h3>Dr. Fernando Oliveira</h3>
+                        <p class="colaborador-especialidade">Clínico Geral</p>
+                        <p class="colaborador-crm">CRM 67890-SP</p>
+                        <p class="colaborador-descricao">Atendimento médico completo para toda a família.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações Section -->
+    <section class="avaliacoes" id="avaliacoes">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O que dizem nossos pacientes</h2>
+                <p class="section-subtitle">Depoimentos reais de quem confia na nossa equipe</p>
+            </div>
+            
+            <div class="avaliacoes-container">
+                <button class="carousel-btn prev" id="prevBtn" aria-label="Avaliação anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="avaliacoes-wrapper">
+                    <div class="avaliacoes-track" id="avaliacoesTrack">
+                        <div class="avaliacao-card">
+                            <div class="avaliacao-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="avaliacao-texto">
+                                "Excelente atendimento! A Dra. Ana é muito atenciosa e profissional. A clínica possui uma infraestrutura moderna e o sistema de agendamento online facilita muito."
+                            </p>
+                            <div class="avaliacao-autor">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Paciente" loading="lazy">
+                                <div>
+                                    <h4>Mariana Souza</h4>
+                                    <p>Paciente desde 2020</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="avaliacao-card">
+                            <div class="avaliacao-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="avaliacao-texto">
+                                "A equipe é extremamente dedicada e o atendimento é humanizado. Sempre me sinto acolhido e seguro. Recomendo para toda a família!"
+                            </p>
+                            <div class="avaliacao-autor">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Paciente" loading="lazy">
+                                <div>
+                                    <h4>João Pedro</h4>
+                                    <p>Paciente desde 2019</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="avaliacao-card">
+                            <div class="avaliacao-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="avaliacao-texto">
+                                "Melhor clínica da região! Os médicos são altamente qualificados e o ambiente é muito limpo e confortável. Nota 10!"
+                            </p>
+                            <div class="avaliacao-autor">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Paciente" loading="lazy">
+                                <div>
+                                    <h4>Carolina Alves</h4>
+                                    <p>Paciente desde 2021</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="avaliacao-card">
+                            <div class="avaliacao-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="avaliacao-texto">
+                                "Atendimento rápido e eficiente. A facilidade de agendar consultas online é um diferencial. Equipe muito competente e prestativa!"
+                            </p>
+                            <div class="avaliacao-autor">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Paciente" loading="lazy">
+                                <div>
+                                    <h4>Ricardo Santos</h4>
+                                    <p>Paciente desde 2018</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="avaliacao-card">
+                            <div class="avaliacao-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="avaliacao-texto">
+                                "Minha família toda é atendida aqui. Confiamos plenamente na equipe médica. O Dr. Carlos é excepcional! Recomendo muito!"
+                            </p>
+                            <div class="avaliacao-autor">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Paciente" loading="lazy">
+                                <div>
+                                    <h4>Beatriz Lima</h4>
+                                    <p>Paciente desde 2017</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn next" id="nextBtn" aria-label="Próxima avaliação">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-subtitle">Estamos prontos para atender você</p>
+            </div>
+            
+            <div class="contato-content">
+                <div class="contato-info">
+                    <h3>Informações de Contato</h3>
+                    <p>Entre em contato conosco através dos canais abaixo ou visite nossa clínica.</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Av. Paulista, 1000 - Bela Vista<br>São Paulo, SP - CEP: 01310-100</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p><a href="tel:+551130000000">(11) 3000-0000</a></p>
+                                <p><a href="tel:+5511999999999">(11) 99999-9999</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p><a href="mailto:contato@saudebemestar.com.br">contato@saudebemestar.com.br</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Horário de Funcionamento</h4>
+                                <p>Segunda a Sexta: 07h às 20h<br>Sábado: 08h às 14h<br>Domingo: Fechado</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contato-actions">
+                        <a href="https://wa.me/5511999999999" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <button class="btn btn-primary" id="btnAgendarContato">
+                            <i class="fas fa-calendar-check"></i> Agendar Consulta
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="contato-mapa">
+                    <h3>Nossa Localização</h3>
+                    <div class="mapa-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1976545982494!2d-46.65612668502207!3d-23.561414484684843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%201000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1645564784584!5m2!1spt-BR!2sbr"
+                            width="100%" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            title="Localização da Clínica Saúde & Bem-Estar">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Saúde & Bem-Estar</span>
+                    </div>
+                    <p>Cuidando de você com excelência e dedicação há mais de 15 anos.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#colaboradores">Colaboradores</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#servicos">Clínica Geral</a></li>
+                        <li><a href="#servicos">Cardiologia</a></li>
+                        <li><a href="#servicos">Ortopedia</a></li>
+                        <li><a href="#servicos">Pediatria</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> (11) 3000-0000</li>
+                        <li><i class="fas fa-envelope"></i> contato@saudebemestar.com.br</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Clínica Saúde & Bem-Estar. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Agendamento -->
+    <div class="modal" id="modalAgendamento">
+        <div class="modal-content">
+            <button class="modal-close" id="closeAgendamento" aria-label="Fechar">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-header">
+                <i class="fas fa-calendar-check"></i>
+                <h2>Agendar Consulta</h2>
+                <p>Preencha os dados para agendar sua consulta</p>
+            </div>
+            
+            <div class="modal-body">
+                <div class="agendamento-steps">
+                    <div class="step active">
+                        <span class="step-number">1</span>
+                        <span class="step-label">Especialidade</span>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <span class="step-label">Profissional</span>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Data e Hora</span>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">4</span>
+                        <span class="step-label">Seus Dados</span>
+                    </div>
+                </div>
+                
+                <div class="agendamento-form" id="agendamentoForm">
+                    <!-- Step 1: Especialidade -->
+                    <div class="form-step active" id="step1">
+                        <h3>Escolha a Especialidade</h3>
+                        <div class="especialidades-grid">
+                            <label class="especialidade-option">
+                                <input type="radio" name="especialidade" value="clinica-geral">
+                                <div class="especialidade-card">
+                                    <i class="fas fa-stethoscope"></i>
+                                    <span>Clínica Geral</span>
+                                </div>
+                            </label>
+                            <label class="especialidade-option">
+                                <input type="radio" name="especialidade" value="cardiologia">
+                                <div class="especialidade-card">
+                                    <i class="fas fa-heart"></i>
+                                    <span>Cardiologia</span>
+                                </div>
+                            </label>
+                            <label class="especialidade-option">
+                                <input type="radio" name="especialidade" value="ortopedia">
+                                <div class="especialidade-card">
+                                    <i class="fas fa-x-ray"></i>
+                                    <span>Ortopedia</span>
+                                </div>
+                            </label>
+                            <label class="especialidade-option">
+                                <input type="radio" name="especialidade" value="pediatria">
+                                <div class="especialidade-card">
+                                    <i class="fas fa-child"></i>
+                                    <span>Pediatria</span>
+                                </div>
+                            </label>
+                            <label class="especialidade-option">
+                                <input type="radio" name="especialidade" value="ginecologia">
+                                <div class="especialidade-card">
+                                    <i class="fas fa-female"></i>
+                                    <span>Ginecologia</span>
+                                </div>
+                            </label>
+                            <label class="especialidade-option">
+                                <input type="radio" name="especialidade" value="neurologia">
+                                <div class="especialidade-card">
+                                    <i class="fas fa-brain"></i>
+                                    <span>Neurologia</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Profissional -->
+                    <div class="form-step" id="step2">
+                        <h3>Escolha o Profissional</h3>
+                        <div class="profissionais-list" id="profissionaisList">
+                            <!-- Será preenchido dinamicamente -->
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Data e Hora -->
+                    <div class="form-step" id="step3">
+                        <h3>Escolha Data e Hora</h3>
+                        <div class="datetime-selection">
+                            <div class="form-group">
+                                <label>Data da Consulta</label>
+                                <input type="date" id="dataConsulta" class="form-input">
+                            </div>
+                            <div class="horarios-disponiveis" id="horariosDisponiveis">
+                                <!-- Será preenchido dinamicamente -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4: Dados do Paciente -->
+                    <div class="form-step" id="step4">
+                        <h3>Seus Dados</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Nome Completo *</label>
+                                <input type="text" id="nomeCompleto" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label>CPF *</label>
+                                <input type="text" id="cpf" class="form-input" placeholder="000.000.000-00" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Data de Nascimento *</label>
+                                <input type="date" id="dataNascimento" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Telefone *</label>
+                                <input type="tel" id="telefone" class="form-input" placeholder="(11) 99999-9999" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label>E-mail *</label>
+                                <input type="email" id="email" class="form-input" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label>Observações</label>
+                                <textarea id="observacoes" class="form-input" rows="3"></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="resumo-agendamento" id="resumoAgendamento">
+                            <!-- Será preenchido dinamicamente -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="btn btn-outline" id="btnVoltar" style="display: none;">
+                        <i class="fas fa-arrow-left"></i> Voltar
+                    </button>
+                    <button class="btn btn-primary" id="btnProximo">
+                        Próximo <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Área do Paciente -->
+    <div class="modal" id="modalAreaPaciente">
+        <div class="modal-content modal-login">
+            <button class="modal-close" id="closeAreaPaciente" aria-label="Fechar">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-header">
+                <i class="fas fa-user-circle"></i>
+                <h2>Área do Paciente</h2>
+                <p>Acesse sua área exclusiva</p>
+            </div>
+            
+            <div class="modal-body">
+                <div class="login-tabs">
+                    <button class="tab-btn active" data-tab="login">Login</button>
+                    <button class="tab-btn" data-tab="cadastro">Cadastro</button>
+                </div>
+                
+                <!-- Tab Login -->
+                <div class="tab-content active" id="tabLogin">
+                    <div class="form-group">
+                        <label>CPF ou E-mail</label>
+                        <input type="text" id="loginUsuario" class="form-input" placeholder="Digite seu CPF ou e-mail">
+                    </div>
+                    <div class="form-group">
+                        <label>Senha</label>
+                        <input type="password" id="loginSenha" class="form-input" placeholder="Digite sua senha">
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="lembrarMe">
+                            <span>Lembrar-me</span>
+                        </label>
+                        <a href="#" class="link-esqueci">Esqueci minha senha</a>
+                    </div>
+                    <button class="btn btn-primary btn-block" id="btnLogin">
+                        <i class="fas fa-sign-in-alt"></i> Entrar
+                    </button>
+                    
+                    <div class="login-beneficios">
+                        <h4>Benefícios da Área do Paciente:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Histórico completo de consultas</li>
+                            <li><i class="fas fa-check"></i> Resultados de exames online</li>
+                            <li><i class="fas fa-check"></i> Agendamento facilitado</li>
+                            <li><i class="fas fa-check"></i> Receitas e atestados digitais</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Tab Cadastro -->
+                <div class="tab-content" id="tabCadastro">
+                    <div class="form-grid">
+                        <div class="form-group full-width">
+                            <label>Nome Completo</label>
+                            <input type="text" id="cadastroNome" class="form-input" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group">
+                            <label>CPF</label>
+                            <input type="text" id="cadastroCpf" class="form-input" placeholder="000.000.000-00">
+                        </div>
+                        <div class="form-group">
+                            <label>Data de Nascimento</label>
+                            <input type="date" id="cadastroDataNasc" class="form-input">
+                        </div>
+                        <div class="form-group full-width">
+                            <label>E-mail</label>
+                            <input type="email" id="cadastroEmail" class="form-input" placeholder="seu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Telefone</label>
+                            <input type="tel" id="cadastroTelefone" class="form-input" placeholder="(11) 99999-9999">
+                        </div>
+                        <div class="form-group">
+                            <label>Celular</label>
+                            <input type="tel" id="cadastroCelular" class="form-input" placeholder="(11) 99999-9999">
+                        </div>
+                        <div class="form-group">
+                            <label>Senha</label>
+                            <input type="password" id="cadastroSenha" class="form-input" placeholder="Mínimo 6 caracteres">
+                        </div>
+                        <div class="form-group">
+                            <label>Confirmar Senha</label>
+                            <input type="password" id="cadastroConfirmarSenha" class="form-input" placeholder="Repita a senha">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="aceitarTermos">
+                            <span>Aceito os <a href="#">termos de uso</a> e <a href="#">política de privacidade</a></span>
+                        </label>
+                    </div>
+                    <button class="btn btn-primary btn-block" id="btnCadastrar">
+                        <i class="fas fa-user-plus"></i> Criar Conta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
